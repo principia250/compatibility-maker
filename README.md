@@ -42,6 +42,7 @@ SOUKOKU は、左右の要素と色付き矢印で双方向の相性を可視化
 | 状態管理 | Zustand |
 | サーバー処理 | Next.js Server Actions |
 | データベース / 認証 | Supabase（PostgreSQL, Auth, Row Level Security） |
+| 実行環境 | Node.js 24.24.0 以上（24.x） |
 | ホスティング | Vercel |
 | ドメイン | Cloudflare |
 | メール | Resend |
